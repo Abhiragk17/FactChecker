@@ -1,0 +1,69 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+#test
+/tests
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+pip-wheel-metadata/
+
+# Pytest cache
+.pytest_cache/
+
+# Pydantic/Cache/Language models
+.mypy_cache/
+
+# Jupyter
+.ipynb_checkpoints
+
+# Editor folders
+.vscode/
+.idea/
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Streamlit runs
+.streamlit/
+
+# Local Weaviate data or local DBs
+weaviate_data/
+
+# Model snapshots (large)
+my_models/
+
+# Local environment files
+.env
+
+# Test outputs
+coverage.xml
+htmlcov/
+
+# Logs
+*.log
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# Language server caches
+.vscode-server/
+
+# Ignore Python compiled shared objects
+*.so
+
+# Ignore lock/CI artefacts
+poetry.lock
+
+# Ignore IntelliJ
+*.iml

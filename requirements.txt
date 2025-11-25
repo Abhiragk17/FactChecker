@@ -1,0 +1,13 @@
+langchain-google-genai
+langchain-weaviate
+langchain-huggingface
+langchain_community
+huggingface_hub[hf_xet]
+weaviate-client
+numpy
+pandas
+python-dotenv
+sentence-transformers
+streamlit
+tqdm
+typer[all]
